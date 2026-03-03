@@ -1912,6 +1912,147 @@ p { color: var(--text-secondary); font-size: 18px; line-height: 1.7; }
   color: var(--text-tertiary);
 }
 
+/* ── Get Started (download + setup) ── */
+.get-started-section {
+  padding: 80px 0 64px;
+  border-top: 1px solid var(--border);
+}
+
+.get-started-section .section-header {
+  margin-bottom: 40px;
+}
+
+.download-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  max-width: 720px;
+  margin: 0 auto 48px;
+}
+
+.dl-card {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  text-align: center;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+.dl-card:hover {
+  border-color: rgba(52,211,153,0.3);
+  box-shadow: 0 12px 36px rgba(0,0,0,0.3);
+  transform: translateY(-3px);
+}
+
+.dl-card-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+  line-height: 1;
+}
+
+.dl-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--text-primary);
+}
+
+.dl-card-sub {
+  font-size: 13px;
+  color: var(--text-tertiary);
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.dl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+.dl-btn-primary {
+  background: var(--emerald);
+  color: #0a0a0b;
+}
+.dl-btn-primary:hover {
+  background: #6ee7b7;
+  box-shadow: 0 4px 16px rgba(52,211,153,0.3);
+}
+.dl-btn-chrome {
+  background: rgba(255,255,255,0.08);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+.dl-btn-chrome:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.2);
+}
+
+.dl-card-meta {
+  margin-top: 10px;
+  font-size: 11px;
+  color: var(--text-tertiary);
+}
+
+/* Setup steps */
+.setup-steps {
+  max-width: 720px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+
+.setup-step-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(52,211,153,0.1);
+  border: 1px solid rgba(52,211,153,0.25);
+  color: var(--emerald);
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 10px;
+}
+
+.setup-step h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.setup-step p {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-tertiary);
+}
+
+.setup-note {
+  max-width: 720px;
+  margin: 28px auto 0;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-tertiary);
+  line-height: 1.6;
+  padding: 12px 20px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.setup-note strong {
+  color: var(--text-secondary);
+}
+
 /* ── Footer ── */
 .footer {
   padding: 48px 0;
@@ -1984,6 +2125,17 @@ p { color: var(--text-secondary); font-size: 18px; line-height: 1.7; }
     margin-left: -16px;
     margin-right: -16px;
     padding: 0 16px;
+  }
+
+  .download-cards {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+
+  .setup-steps {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    gap: 16px;
   }
 }
 
@@ -2600,55 +2752,66 @@ p { color: var(--text-secondary); font-size: 18px; line-height: 1.7; }
   <div class="container reveal">
     <h2>Still scrolling?</h2>
     <p>You could've already installed it. One afternoon of focus and you'll wonder why you waited.</p>
-    <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 12px;">
-      <a href="/downloads/Intentional-1.0.dmg" class="btn-primary" style="font-size: 18px; padding: 18px 48px;">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        Download Mac App
-      </a>
-      <a href="/downloads/Intentional-Extension.zip" class="btn-ghost" style="font-size: 18px; padding: 18px 48px;">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        Download Chrome Extension
-      </a>
-    </div>
-    <p class="sys-req">macOS 13+ &middot; Apple Silicon &middot; Both required for full experience</p>
+    <a href="/downloads/Intentional-1.0.dmg" class="btn-primary" style="font-size: 18px; padding: 18px 48px;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Download Intentional Free
+    </a>
+    <p class="sys-req">macOS 13+ &middot; Apple Silicon &amp; Intel &middot; Free 7-day trial</p>
+    <a href="#get-started" style="display:inline-block;margin-top:12px;font-size:13px;color:var(--text-tertiary);text-decoration:none;transition:color 0.2s;">Also need the Chrome extension? &darr;</a>
   </div>
 </section>
 
-<!-- ════════════════════════ INSTALL ════════════════════════ -->
-<section style="padding: 80px 0; border-top: 1px solid var(--border);" id="install">
+<!-- ════════════════════════ GET STARTED ════════════════════════ -->
+<section class="get-started-section" id="get-started">
   <div class="container">
-    <div style="max-width: 680px; margin: 0 auto;">
-      <h2 style="text-align: center; margin-bottom: 48px;">Setup in 3 minutes</h2>
+    <div class="section-header reveal">
+      <div class="section-label emerald">GET STARTED</div>
+      <h2>Download both. Connect in seconds.</h2>
+    </div>
 
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px;">
-        <div style="background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px;">
-          <h3 style="font-size: 16px; margin-bottom: 16px; display: flex; align-items: center; gap: 8px;">
-            <span style="font-size: 22px;">&#xF8FF;</span> Mac App
-          </h3>
-          <ol style="padding-left: 18px; font-size: 14px; color: var(--text-secondary); line-height: 2;">
-            <li>Open the .dmg, drag to Applications</li>
-            <li>Open Intentional from Applications</li>
-            <li>If blocked: System Settings &rarr; Privacy &amp; Security &rarr; <strong style="color: var(--text-primary);">Open Anyway</strong></li>
-            <li>Grant accessibility permissions</li>
-          </ol>
-        </div>
-
-        <div style="background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px;">
-          <h3 style="font-size: 16px; margin-bottom: 16px; display: flex; align-items: center; gap: 8px;">
-            <span style="font-size: 22px;">&#x1F310;</span> Chrome Extension
-          </h3>
-          <ol style="padding-left: 18px; font-size: 14px; color: var(--text-secondary); line-height: 2;">
-            <li>Unzip the download</li>
-            <li>Go to <strong style="color: var(--text-primary);">chrome://extensions</strong></li>
-            <li>Toggle <strong style="color: var(--text-primary);">Developer mode</strong> (top right)</li>
-            <li>Click <strong style="color: var(--text-primary);">Load unpacked</strong> &rarr; select folder</li>
-          </ol>
-        </div>
+    <div class="download-cards reveal">
+      <div class="dl-card">
+        <div class="dl-card-icon">&#xF8FF;</div>
+        <h3>macOS App</h3>
+        <div class="dl-card-sub">Focus enforcement, schedule builder, earned browse tracking</div>
+        <a href="/downloads/Intentional-1.0.dmg" class="dl-btn dl-btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download for Mac
+        </a>
+        <div class="dl-card-meta">macOS 13+ &middot; Apple Silicon &amp; Intel &middot; 273 MB</div>
       </div>
+      <div class="dl-card">
+        <div class="dl-card-icon">&#x1F310;</div>
+        <h3>Chrome Extension</h3>
+        <div class="dl-card-sub">In-browser content filtering, intent prompts, session management</div>
+        <a href="/downloads/Intentional-Extension.zip" class="dl-btn dl-btn-chrome">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Extension
+        </a>
+        <div class="dl-card-meta">Chrome &middot; Chromium browsers &middot; 11 MB</div>
+      </div>
+    </div>
 
-      <p style="text-align: center; margin-top: 24px; font-size: 14px; color: var(--text-tertiary);">
-        Both the Mac app and Chrome extension are required. The app handles focus enforcement and time tracking; the extension filters content in your browser.
-      </p>
+    <div class="setup-steps reveal">
+      <div class="setup-step">
+        <div class="setup-step-num">1</div>
+        <h4>Install the app</h4>
+        <p>Open the .dmg, drag to Applications, launch. Grant accessibility permissions when prompted.</p>
+      </div>
+      <div class="setup-step">
+        <div class="setup-step-num">2</div>
+        <h4>Load the extension</h4>
+        <p>Unzip, open <strong>chrome://extensions</strong>, enable Developer Mode, click "Load unpacked" and select the folder.</p>
+      </div>
+      <div class="setup-step">
+        <div class="setup-step-num">3</div>
+        <h4>They auto-connect</h4>
+        <p>The extension detects the running app automatically. You'll see a green dot in the extension popup.</p>
+      </div>
+    </div>
+
+    <div class="setup-note reveal">
+      <strong>Heads up:</strong> The app is signed but not yet notarized — macOS will ask you to confirm via System Settings &rarr; Privacy &amp; Security &rarr; "Open Anyway." The extension is sideloaded, so Chrome will show a developer mode banner on launch — just dismiss it. Both are temporary during beta.
     </div>
   </div>
 </section>
@@ -2658,7 +2821,9 @@ p { color: var(--text-secondary); font-size: 18px; line-height: 1.7; }
   <div class="container">
     <div class="footer-links">
       <a href="#">Privacy</a>
-      <a href="mailto:ameer.rayan@gmail.com">Support</a>
+      <a href="#">Support</a>
+      <a href="#">Twitter</a>
+      <a href="#">GitHub</a>
     </div>
     <p class="footer-copy">&copy; 2026 Intentional. Built with too much screen time.</p>
   </div>
